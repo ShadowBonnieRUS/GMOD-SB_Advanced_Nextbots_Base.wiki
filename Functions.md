@@ -1,0 +1,1 @@
+Here are descriptions for functions used in base. 
