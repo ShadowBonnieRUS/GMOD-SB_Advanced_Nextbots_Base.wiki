@@ -6,6 +6,7 @@ Names marked with CL indicate that this function is client side function.
 Names marked with SH indicate that this function is shared function (server side and client side).
 
 ## behaviour.lua
+Сontains functions related to behavior.
 
 ### *SV NEXTBOT:BehaveStart
 Creating behaviour thread using NEXTBOT:BehaviourCoroutine. Also setups task list and default tasks.
@@ -74,4 +75,34 @@ Arguments: 1
 1. number | Capabilities to remove. See CAP_ Enums
 
 Returns: 0
+
+## cl_playercontrol.lua
+Contains functions related to the player's control of the bot (client side).
+
+### CL NEXTBOT:ModifyPlayerControlHUD
+Allows modify HUD with bot's info.
+
+Arguments: 4
+1. number | X HUD coordinate.
+2. number | Y HUD coordinate.
+3. number | Width of health bar.
+4. number | Height of health bar.
+
+Returns: 1
+1. bool | Return true to prevent drawing default HUD.
+
+## drive.lua
+Contains functions, that allows to drive (control) bot.
+
+### *SH NEXTBOT:GetEntityDriveMode
+Sets right drive mode
+
+### NEXTBOT:ModifyControlPlayerButtons
+Allows modify buttons when bot controlled by player.
+
+Arguments: 1
+1. number | Buttons from MoveData.
+
+Returns: 1
+2. any | Return modified buttons (number) or nil to not change.
 
