@@ -95,14 +95,154 @@ Returns: 1
 Contains functions, that allows to drive (control) bot.
 
 ### *SH NEXTBOT:GetEntityDriveMode
-Sets right drive mode
+Sets right drive mode.
 
-### NEXTBOT:ModifyControlPlayerButtons
+### SH NEXTBOT:ModifyControlPlayerButtons
 Allows modify buttons when bot controlled by player.
 
 Arguments: 1
 1. number | Buttons from MoveData.
 
 Returns: 1
-2. any | Return modified buttons (number) or nil to not change.
+1. any | Return modified buttons (number) or nil to not change.
 
+## enemy.lua
+Contains functions related to enemy handling.
+
+### SV NEXTBOT:SetEnemy
+Sets active enemy of bot.
+
+Arguments: 1
+1. Entity | Enemy to set.
+
+Returns: 0
+
+### SV NEXTBOT:GetEnemy
+Returns active enemy of bot.
+
+Arguments: 0
+
+Returns: 1
+1. Entity | Enemy.
+
+### SV NEXTBOT:SetClassRelationship
+Sets how bot feels towards entities with that class.
+
+Arguments: 3
+1. string | Entities classname.
+2. number | Disposition. See D_* Enums.
+3. (optional) number | How strong relationship is.
+
+Returns: 0
+
+### SV NEXTBOT:SetEntityRelationship
+Sets how bot feels towards entity.
+
+Arguments: 3
+1. Entity | Entity to apply relationship
+2. number | Disposition. See D_* Enums
+3. (optional) number | How strong relationship is.
+
+Returns: 0
+
+### SV NEXTBOT:GetRelationship
+Returns how bot feels about this entity.
+
+Arguments: 1
+1. Entity | Entity to get disposition from.
+
+Returns: 2
+1. number | Priority disposition. See D_* Enums.
+2. number | Priority of disposition.
+
+### SV NEXTBOT:EntShootPos
+Returns where bot should aim while shooting at this entity. Also used in line of sight tests.
+
+Arguments: 2
+1. Entity | Entity to get shoot pos.
+2. (optional) bool | Should choose random hitbox to get position.
+
+Returns: 1
+1. number | Vector | Position where we should aim.
+
+### SV NEXTBOT:CanSeePosition
+Line of sight test. Returns should we see that position.
+
+Arguments: 1
+1. Vector | Position to test. Can be also Entity, in this case will be used NEXTBOT:EntShootPos position.
+
+Returns: 1
+1. bool | Bot see position or not.
+
+### SV NEXTBOT:UpdateEnemyMemory
+Updates bot's memory of this enemy.
+
+Arguments: 2
+1. Entity | Enemy to update.
+2. Vector | Position where bot see enemy.
+
+Returns: 0
+
+### SV NEXTBOT:ClearEnemyMemory
+Clears bot memory of this enemy.
+
+Arguments: 1
+1. (optional) Entity | enemy | Enemy to clear memory of. If unset, will be used NEXTBOT:GetEnemy 
+
+Returns: 0
+
+### SV NEXTBOT:FindEnemies
+Finds all enemies that can be seen from bot position and updates memory.
+
+Arguments: 0
+
+Returns: 0
+
+### SV NEXTBOT:GetKnownEnemies
+Returns all entities that in bot's enemy memory.
+
+Arguments: 0
+
+Returns: 1
+1. table | Enemies table
+
+### SV NEXTBOT:GetLastEnemyPosition
+Returns last updated position of enemy.
+
+Arguments: 1
+1. Entity | Enemy to get position.
+
+Returns: 1
+1. Vector | Last known position. Returns nil if enemy is not in bot memory.
+
+### SV NEXTBOT:HaveEnemy
+Returns if bot have enemy.
+
+Arguments: 0
+
+Returns: 1
+1. bool | Bot have enemy or not.
+
+### !SV NEXTBOT:ForgetOldEnemies
+Clears bot memory from enemies that not valid, not updating very long time or not should be enemy.
+
+Arguments: 0
+
+Returns: 0
+
+### SV NEXTBOT:ShouldBeEnemy
+Returns should bot mark this entity as enemy.
+
+Arguments: 1
+1. Entity | Entity to check.
+
+Returns: 1
+1. bool | Should be enemy or not.
+
+### SV NEXTBOT:FindPriorityEnemy
+Returns highest priority enemy.
+
+Arguments: 0
+
+Returns: 1
+1. Entity | Highest priority enemy or NULL.
