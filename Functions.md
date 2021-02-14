@@ -1,9 +1,15 @@
 Here are descriptions for functions used in base.
 
 Names marked with * indicate that this function overwrites base_nextbot entity function or default engine function.
+
+Names marked with ! indicate that this function is internal function (you can use it, but you should not).
+
 Names marked with SV indicate that this function is server side function.
+
 Names marked with CL indicate that this function is client side function.
+
 Names marked with SH indicate that this function is shared function (server side and client side).
+
 
 ## behaviour.lua
 Сontains functions related to behavior.
