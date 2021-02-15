@@ -289,7 +289,7 @@ Returns: 0
 Dissolving entity.
 
 Arguments: 1
-1. ⭕ Entity | ent | Entity to dissolve. Without this will be used bot entity.
+1. ⭕ Entity | Entity to dissolve. Without this will be used bot entity.
 
 Returns: 0
 
