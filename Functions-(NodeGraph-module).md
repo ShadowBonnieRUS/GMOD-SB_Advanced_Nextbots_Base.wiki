@@ -104,7 +104,7 @@ Returns is node valid or not.
 
 Arguments: 0  
 Returns: 1
-1. boo | Is node valid or not.
+1. bool | Is node valid or not.
 ***
 ### 🔹 SBNodeGraphPathFollower:Compute
 Same as [PathFollower:Compute](https://wiki.facepunch.com/gmod/PathFollower:Compute)  
