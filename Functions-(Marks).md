@@ -1,10 +1,10 @@
-Marks used to describe functions and arguments features.
+Marks used to describe functions, variables and arguments features.
 
-## Functions
-✏️ - function overwrites default base_nextbot entity function (or base_entity entity function).  
-⚠️ - function is internal function (you can use it, but you should not unless you know what you are doing, because you can break base functional).  
-🔹 - function is server side function.  
-🔸 - function is client side function.  
+## Functions and variables
+✏️ - function/variable overwrites default base_nextbot entity function/variable (or base_entity entity function/variable).  
+⚠️ - function/variable is internal function/variable (you can use it, but you should not unless you know what you are doing, because you can break base functional).  
+🔹 - function/variable is server side function/variable.  
+🔸 - function/variable is client side function/variable.  
 
 ## Arguments
 ⭕ - argument is optional.
