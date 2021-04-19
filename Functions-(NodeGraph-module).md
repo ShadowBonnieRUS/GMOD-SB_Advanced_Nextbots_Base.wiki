@@ -24,7 +24,7 @@ Returns: 1
 1. number | Nodes count.
 ***
 ### 🔹 SBAdvancedNextbotNodeGraph.GetNearestNode
-Returns nearest node to given position. If ConVar `sb_anb_nodegraph_accurategetnearestnode` is 1, function will return nearest node to nearest connection to give position.
+Returns nearest node to given position. If ConVar `sb_anb_nodegraph_accurategetnearestnode` is 1, function will return nearest node to nearest connection to given position.
 
 Arguments: 1
 1. Vector | Position.
@@ -40,6 +40,13 @@ Arguments: 1
 
 Returns: 1
 1. any | Nearest node or nil.
+***
+### 🔹 SBAdvancedNextbotNodeGraph.GetEditOps
+Returns table, where keys are node IDs and values are WorldCraft node IDs. Used to get WC node ID using default node ID.
+
+Arguments: 0  
+Returns: 1
+1. table | Table to convert node ID to WC version.
 ***
 ### 🔹 SBNodeGraphNode:GetOrigin
 Returns origin of node.
