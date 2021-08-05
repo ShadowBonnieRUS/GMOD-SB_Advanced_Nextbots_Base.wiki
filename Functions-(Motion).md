@@ -409,6 +409,21 @@ Arguments: 0
 Returns: 1
 1. number | Hull type. See HULL_* Enums.
 ***
+### 🔹 NEXTBOT:SetDuckHullType
+Sets duck hull type for bot.
+
+Arguments: 1
+1. number | Hull type. See HULL_* Enums.
+
+Returns: 0
+***
+### 🔹 NEXTBOT:GetDuckHullType
+Returns duck hull type for bot.
+
+Arguments: 0  
+Returns: 1
+1. number | Hull type. See HULL_* Enums.
+***
 ### 🔹 NEXTBOT:JumpToPos
 Makes bot jump to given position. Jump height depends on height difference of given position and current position.
 
